@@ -1,0 +1,29 @@
+{
+  "dubai_real_estate": {
+    "label": "Dubai Real Estate Market Trends",
+    "keywords": ["dubai", "dld", "off-plan", "offplan", "property", "real estate", "emaar", "damac", "roi", "freehold", "mortgage rate", "villa", "apartment", "launch"],
+    "feeds": [
+      { "name": "Dubai Chronicle", "url": "https://www.dubaichronicle.com/feed/" },
+      { "name": "The Arabian Post", "url": "https://thearabianpost.com/feed/" },
+      { "name": "Gulf Today - Business", "url": "https://www.gulftoday.ae/rssFeed/52/" }
+    ]
+  },
+  "finance_macro": {
+    "label": "Finance & Macroeconomics",
+    "keywords": ["interest rate", "fed", "inflation", "mortgage", "dirham", "currency", "crypto", "bitcoin", "central bank", "gdp", "uae economy", "cbuae"],
+    "feeds": [
+      { "name": "Investing.com - Economy News", "url": "https://www.investing.com/rss/news_285.rss" },
+      { "name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/" },
+      { "name": "Gulf Today - Business", "url": "https://www.gulftoday.ae/rssFeed/52/" },
+      { "name": "Zawya", "url": "https://www.zawya.com/sitemaps/en/rss" }
+    ]
+  },
+  "proptech_social": {
+    "label": "Social Media & PropTech Trends",
+    "keywords": ["algorithm", "instagram", "tiktok", "proptech", "ai", "social media", "meta", "youtube", "virtual tour", "marketing"],
+    "feeds": [
+      { "name": "TechCrunch", "url": "https://techcrunch.com/feed/" },
+      { "name": "Social Media Today", "url": "https://www.socialmediatoday.com/feeds/news/" }
+    ]
+  }
+}

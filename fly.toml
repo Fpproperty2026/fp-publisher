@@ -1,0 +1,29 @@
+# Only used if you deploy via Fly.io instead of Railway (see DEPLOYMENT.md).
+# Run `fly launch` first - it will offer to overwrite this file with your app
+# name and region filled in; keep the [mounts] section so data isn't wiped
+# on every deploy.
+app = "fp-publisher"
+primary_region = "dxb"
+
+[build]
+
+[env]
+  PORT = "4000"
+
+[mounts]
+  source = "fp_data"
+  destination = "/app/data"
+
+[[services]]
+  internal_port = 4000
+  protocol = "tcp"
+
+  [[services.ports]]
+    port = 80
+    handlers = ["http"]
+  [[services.ports]]
+    port = 443
+    handlers = ["tls", "http"]
+
+  [[services.http_checks]]
+    path = "/"

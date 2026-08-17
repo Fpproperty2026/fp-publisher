@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FP Publisher — Footprint Real Estate</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>FP Publisher</h1>
+    <p class="sub">Give it content once — review every platform's copy — press Publish.</p>
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="content">Content Publisher</button>
+      <button class="tab-btn" data-tab="news">Dubai News Digest</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="tab-content" class="tab-panel">
+      <section class="card" id="new-post-card">
+        <h2>New content</h2>
+        <form id="new-post-form">
+          <label>Base Meta caption (Facebook & Instagram core message)
+            <textarea name="baseCaption" rows="4" placeholder="e.g. Introducing 2-bed apartments at Emaar Beachfront, starting AED 2.1M with 8% projected ROI..." required></textarea>
+          </label>
+          <div class="row">
+            <label>Media type
+              <select name="mediaType">
+                <option value="image">Image / Carousel</option>
+                <option value="video">Video / Reel</option>
+              </select>
+            </label>
+            <label>Community / location tag
+              <input type="text" name="community" placeholder="e.g. Dubai Marina" />
+            </label>
+            <label>Schedule for (optional)
+              <input type="datetime-local" name="scheduledFor" />
+            </label>
+          </div>
+          <label>Media file (image or video)
+            <input type="file" name="media" accept="image/*,video/*" />
+          </label>
+          <label>Platforms to generate for
+            <div class="checks" id="platform-checks"></div>
+          </label>
+          <button type="submit">Generate copy for all platforms</button>
+        </form>
+      </section>
+
+      <section class="card" id="connector-status-card">
+        <h2>Connector status</h2>
+        <div id="connector-status">Loading…</div>
+      </section>
+
+      <section id="posts-feed"></section>
+    </div>
+
+    <div id="tab-news" class="tab-panel" style="display:none">
+      <section class="card">
+        <h2>Dubai News Digest</h2>
+        <p class="meta-line">Runs automatically every day at 07:00 Dubai time. Real estate market trends, finance &amp; macro, and social/PropTech — filtered, deduped, ready to paste.</p>
+        <div class="row">
+          <label>Lookback window (days)
+            <input type="number" id="news-days" value="1" min="1" max="30" />
+          </label>
+          <label>Max stories per category
+            <input type="number" id="news-top" value="5" min="1" max="20" />
+          </label>
+        </div>
+        <button id="news-run-btn">Run digest now</button>
+        <span id="news-run-status" class="meta-line"></span>
+      </section>
+
+      <section class="card" id="news-history-card">
+        <h2>Past digests</h2>
+        <div id="news-history"></div>
+      </section>
+
+      <section id="news-digest-view"></section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
