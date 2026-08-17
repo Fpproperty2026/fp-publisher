@@ -19,9 +19,15 @@ Read this before making any change to this repo.
    -> wait for the user's answer. Only push if they say yes.
    ```
 
-3. Branch is `main`. Remote is `https://github.com/Fpproperty2026/fp-publisher.git`.
+3. **Keep the remote in sync — don't let commits pile up.** The user works on the
+   live website, so local and `origin/main` should not drift far apart. At each
+   natural stopping point, if there are unpushed commits, ask whether to push.
+   Don't silently sit on a stack of commits, and don't push to clear them either
+   — ask, then act on the answer.
 
-4. **Never commit `.env`** or any real API credentials. `.gitignore` blocks it;
+4. Branch is `main`. Remote is `https://github.com/Fpproperty2026/fp-publisher.git`.
+
+5. **Never commit `.env`** or any real API credentials. `.gitignore` blocks it;
    don't override that. `.env.example` is the tracked blank template.
 
 ## Project structure
